@@ -1,32 +1,21 @@
-<img src="assets/observatory-identity.svg" width="100%" alt="Rishitha Chappidi — Robotics, control systems, and applied machine learning" />
+<img src="assets/observatory-identity.svg" width="100%" alt="Rishitha Chappidi — Robotics, control systems, and applied ML" />
 
-<p align="center">
-  B.Tech in Artificial Intelligence &amp; Data Science · Amrita Vishwa Vidyapeetham, Coimbatore<br />
-  <a href="resume/Rishitha-Chappidi-Resume.pdf"><b>Résumé</b></a> &nbsp;·&nbsp;
-  <a href="https://rishithachappidi.github.io/Portfolio/"><b>Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/rishitha-chappidi/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="pages/experience.md">Experience</a>
-</p>
+B.Tech in AI & Data Science · Amrita Vishwa Vidyapeetham, Coimbatore
 
-## Projects
+[Résumé](resume/Rishitha-Chappidi-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/rishitha-chappidi/)
 
-<p align="center">
-  <a href="https://github.com/Rishithachappidi/AntBot-Hexapod-Surveillance"><img src="assets/observatory-antbot.svg" width="32%" alt="AntBot source code" /></a>
-  <a href="https://github.com/Rishithachappidi/Communication-Aware-Fault-Tolerant-Attitude-Coordination-of-Four-Satellites"><img src="assets/observatory-satellites.svg" width="32%" alt="Satellite attitude control source code" /></a>
-  <a href="https://rishithachappidi.github.io/Quantum-Circuit-Optimization-Advisor/"><img src="assets/observatory-quantum.svg" width="32%" alt="Quantum Circuit Advisor browser demo" /></a>
-</p>
+## Selected work
 
-| Project | What it does | Open |
-| --- | --- | --- |
-| **AntBot** | Hexapod locomotion tested in simulation and on a physical prototype. | [Code](https://github.com/Rishithachappidi/AntBot-Hexapod-Surveillance) · [IEEE paper](https://doi.org/10.1109/ICAECT68478.2026.11426098) |
-| **Four-satellite attitude control** | Fault-tolerant pointing evaluated across 440 held-out simulation runs. | [Code](https://github.com/Rishithachappidi/Communication-Aware-Fault-Tolerant-Attitude-Coordination-of-Four-Satellites) · [Results](https://github.com/Rishithachappidi/Communication-Aware-Fault-Tolerant-Attitude-Coordination-of-Four-Satellites/blob/main/results/holdout/REPORT.md) |
-| **Quantum Circuit Optimization Advisor** | Compares Qiskit optimization levels using circuit depth, gate counts, and modeled noise. | [Code](https://github.com/Rishithachappidi/Quantum-Circuit-Optimization-Advisor) · [Demo](https://rishithachappidi.github.io/Quantum-Circuit-Optimization-Advisor/) |
-| **SupplyGrid** | Simulates supplier outages and compares audited recovery plans. | [Code](https://github.com/Rishithachappidi/SupplyGrid_) · [Scenario lab](https://rishithachappidi.github.io/SupplyGrid_/) |
-| **Fake Job Recruitment Detection** | Compares classifiers for detecting fraudulent job postings. | [Notebook and results](https://github.com/Rishithachappidi/Fake-Job-Recruitment-Detection) |
-| **5G Edge Scheduling** | Compares Q-learning and deadline-based scheduling in simulation. | [Code and results](https://github.com/Rishithachappidi/Adaptive-Task-Scheduling-5G-Edge-Computing) |
+<table><tr><td width="40%"><img src="assets/observatory-antbot.svg" width="100%" alt="AntBot" /></td><td><h3>AntBot</h3><p>Hexapod locomotion tested in simulation and on a physical prototype. I co-authored the associated IEEE conference paper.</p><p><sub>Python · Inverse kinematics · Tripod gait</sub></p><a href="https://github.com/Rishithachappidi/AntBot-Hexapod-Surveillance">Source code</a></td></tr></table>
 
-## Building in public
+<table><tr><td width="40%"><img src="assets/observatory-satellites.svg" width="100%" alt="Four-satellite attitude control" /></td><td><h3>Four-satellite attitude control</h3><p>In one held-out pointing-fault scenario, event scheduling reduced packet attempts by about 45% with about 0.02° more pairwise RMS attitude error.</p><p><sub>MATLAB/Simulink · Fault recovery · 440 held-out runs</sub></p><a href="https://github.com/Rishithachappidi/Communication-Aware-Fault-Tolerant-Attitude-Coordination-of-Four-Satellites">Source code</a></td></tr></table>
 
-<img src="assets/observatory-activity.svg" width="100%" alt="Contribution skyline for 16 recent weeks with an illustrated six-legged rover. On Dec 16, 2026, GitHub showed 317 contributions across 97 active days in the past year. The final week is partial." />
+<table><tr><td width="40%"><img src="assets/observatory-quantum.svg" width="100%" alt="Quantum Circuit Optimization Advisor" /></td><td><h3>Quantum Circuit Optimization Advisor</h3><p>Compares Qiskit optimization levels using circuit depth, gate counts, and modeled noise. Includes an interactive browser dashboard.</p><p><sub>Python · Qiskit · Random Forest · Streamlit</sub></p><a href="https://github.com/Rishithachappidi/Quantum-Circuit-Optimization-Advisor">Source code</a></td></tr></table>
 
-[View GitHub activity](https://github.com/Rishithachappidi#js-contribution-activity-description) · [All repositories](https://github.com/Rishithachappidi?tab=repositories)
+## More work
+
+**SupplyGrid** — Supplier disruption simulation, audited recovery optimization, and inventory replanning. [Code](https://github.com/Rishithachappidi/SupplyGrid_)
+
+**Fake Job Recruitment Detection** — Comparison of Logistic Regression, Linear SVM, and Random Forest on job-posting data. [Code](https://github.com/Rishithachappidi/Fake-Job-Recruitment-Detection)
+
+**5G Edge Scheduling** — Q-learning and EDF scheduling evaluated under simulated workloads. [Code](https://github.com/Rishithachappidi/Adaptive-Task-Scheduling-5G-Edge-Computing)
