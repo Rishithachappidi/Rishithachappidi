@@ -1,59 +1,32 @@
-<img width="100%" src="assets/portfolio-banner.jpg" alt="" />
-
-# Rishitha Chappidi
-
-
-
-
-I’m a B.Tech student in Artificial Intelligence and Data Science at Amrita Vishwa Vidyapeetham, Coimbatore. My recent work spans robotics, spacecraft simulation, and applied machine learning.
-
-
-
-
-[Résumé](resume/Rishitha-Chappidi-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/rishitha-chappidi/) · [Portfolio](https://rishithachappidi.github.io/Portfolio/)
-
-
-
-
-## Featured projects
-
+<img src="assets/observatory-identity.svg" width="100%" alt="Rishitha Chappidi — Robotics, control systems, and applied machine learning" />
 
 <p align="center">
-  <a href="https://github.com/Rishithachappidi/AntBot-Hexapod-Surveillance"><img width="30%" src="assets/portfolio-antbot.jpg" alt="AntBot — Illustration of a hexapod robot" /></a>
-  <a href="https://github.com/Rishithachappidi/Communication-Aware-Fault-Tolerant-Attitude-Coordination-of-Four-Satellites"><img width="30%" src="assets/portfolio-satellites.jpg" alt="Satellite attitude control — Illustration of spacecraft in formation" /></a>
-  <a href="https://github.com/Rishithachappidi/Quantum-Circuit-Optimization-Advisor"><img width="30%" src="assets/portfolio-quantum.jpg" alt="Quantum Circuit Advisor — Illustration of a quantum hardware assembly" /></a>
+  B.Tech in Artificial Intelligence &amp; Data Science · Amrita Vishwa Vidyapeetham, Coimbatore<br />
+  <a href="resume/Rishitha-Chappidi-Resume.pdf"><b>Résumé</b></a> &nbsp;·&nbsp;
+  <a href="https://rishithachappidi.github.io/Portfolio/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/rishitha-chappidi/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="pages/experience.md">Experience</a>
 </p>
 
-<p align="center"><a href="https://github.com/Rishithachappidi/AntBot-Hexapod-Surveillance">AntBot</a> &nbsp; · &nbsp; <a href="https://github.com/Rishithachappidi/Communication-Aware-Fault-Tolerant-Attitude-Coordination-of-Four-Satellites">Satellite attitude control</a> &nbsp; · &nbsp; <a href="https://github.com/Rishithachappidi/Quantum-Circuit-Optimization-Advisor">Quantum Circuit Advisor</a></p>
+## Projects
 
+<p align="center">
+  <a href="https://github.com/Rishithachappidi/AntBot-Hexapod-Surveillance"><img src="assets/observatory-antbot.svg" width="32%" alt="AntBot source code" /></a>
+  <a href="https://github.com/Rishithachappidi/Communication-Aware-Fault-Tolerant-Attitude-Coordination-of-Four-Satellites"><img src="assets/observatory-satellites.svg" width="32%" alt="Satellite attitude control source code" /></a>
+  <a href="https://rishithachappidi.github.io/Quantum-Circuit-Optimization-Advisor/"><img src="assets/observatory-quantum.svg" width="32%" alt="Quantum Circuit Advisor browser demo" /></a>
+</p>
 
+| Project | What it does | Open |
+| --- | --- | --- |
+| **AntBot** | Hexapod locomotion tested in simulation and on a physical prototype. | [Code](https://github.com/Rishithachappidi/AntBot-Hexapod-Surveillance) · [IEEE paper](https://doi.org/10.1109/ICAECT68478.2026.11426098) |
+| **Four-satellite attitude control** | Fault-tolerant pointing evaluated across 440 held-out simulation runs. | [Code](https://github.com/Rishithachappidi/Communication-Aware-Fault-Tolerant-Attitude-Coordination-of-Four-Satellites) · [Results](https://github.com/Rishithachappidi/Communication-Aware-Fault-Tolerant-Attitude-Coordination-of-Four-Satellites/blob/main/results/holdout/REPORT.md) |
+| **Quantum Circuit Optimization Advisor** | Compares Qiskit optimization levels using circuit depth, gate counts, and modeled noise. | [Code](https://github.com/Rishithachappidi/Quantum-Circuit-Optimization-Advisor) · [Demo](https://rishithachappidi.github.io/Quantum-Circuit-Optimization-Advisor/) |
+| **SupplyGrid** | Simulates supplier outages and compares audited recovery plans. | [Code](https://github.com/Rishithachappidi/SupplyGrid_) · [Scenario lab](https://rishithachappidi.github.io/SupplyGrid_/) |
+| **Fake Job Recruitment Detection** | Compares classifiers for detecting fraudulent job postings. | [Notebook and results](https://github.com/Rishithachappidi/Fake-Job-Recruitment-Detection) |
+| **5G Edge Scheduling** | Compares Q-learning and deadline-based scheduling in simulation. | [Code and results](https://github.com/Rishithachappidi/Adaptive-Task-Scheduling-5G-Edge-Computing) |
 
+## Building in public
 
-### AntBot — hexapod robotics
+<img src="assets/observatory-activity.svg" width="100%" alt="Contribution skyline for 16 recent weeks with an illustrated six-legged rover. On Dec 16, 2026, GitHub showed 317 contributions across 97 active days in the past year. The final week is partial." />
 
-
-I co-authored an IEEE conference paper on a low-cost hexapod whose tripod gait was evaluated in simulation and on a physical prototype. The repository includes Python scripts for inverse kinematics, gait trajectories, and stability analysis.  
-[Repository](https://github.com/Rishithachappidi/AntBot-Hexapod-Surveillance) · [IEEE paper](https://doi.org/10.1109/ICAECT68478.2026.11426098)
-
-
-
-
-### Four-satellite attitude control
-
-
-A MATLAB/Simulink testbed for coordinated pointing under communication and actuator faults. In one held-out pointing-fault scenario, event-based communication reduced packet attempts by about 45% while increasing pairwise RMS attitude error by about 0.02°.  
-[Repository](https://github.com/Rishithachappidi/Communication-Aware-Fault-Tolerant-Attitude-Coordination-of-Four-Satellites) · [Held-out evaluation](https://github.com/Rishithachappidi/Communication-Aware-Fault-Tolerant-Attitude-Coordination-of-Four-Satellites/blob/main/results/holdout/REPORT.md)
-
-
-
-
-### Quantum Circuit Optimization Advisor
-
-
-An interactive comparison of Qiskit optimization levels using circuit depth, gate counts, and modeled noise. The Streamlit app runs live transpilation and inference, and the browser demo lets you explore saved benchmark comparisons.  
-[Repository](https://github.com/Rishithachappidi/Quantum-Circuit-Optimization-Advisor) · [Browser demo](https://rishithachappidi.github.io/Quantum-Circuit-Optimization-Advisor/)
-
-
-
-
-[More projects](pages/projects.md) · [Experience](pages/experience.md)
+[View GitHub activity](https://github.com/Rishithachappidi#js-contribution-activity-description) · [All repositories](https://github.com/Rishithachappidi?tab=repositories)
