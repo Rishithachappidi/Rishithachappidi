@@ -1,21 +1,19 @@
-<img src="assets/observatory-identity.svg" width="100%" alt="Rishitha Chappidi — Robotics, control systems, and applied ML" />
+<img src="assets/observatory-identity.svg" width="100%" alt="Rishitha Chappidi · AI and Data Science" />
 
 B.Tech in AI & Data Science · Amrita Vishwa Vidyapeetham, Coimbatore
 
-[Résumé](resume/Rishitha-Chappidi-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/rishitha-chappidi/)
+## Research and engineering
 
-## Selected work
+<table width="100%">
+<tr><td width="34%"><img src="assets/portfolio-antbot.jpg" width="270" alt="Illustration for AntBot" /></td><td><sub><b>ROBOTICS · IEEE CONFERENCE PAPER</b></sub><h3>AntBot</h3><p>A low-cost six-legged robot. The team used inverse kinematics to plan foot trajectories and tested tripod-gait locomotion in simulation and on a physical prototype. I co-authored the paper.</p></td></tr>
+<tr><td width="34%"><img src="assets/portfolio-satellites.jpg" width="270" alt="Illustration for Four-satellite attitude control" /></td><td><sub><b>DISTRIBUTED CONTROL · MATLAB/SIMULINK</b></sub><h3>Four-satellite attitude control</h3><p>Across 440 held-out runs, the simulation evaluated coordinated pointing under faults. In one pointing-fault scenario, event-based scheduling cut packet attempts by about 45%, with about 0.02° more pairwise RMS attitude error.</p></td></tr>
+<tr><td width="34%"><img src="assets/portfolio-quantum.jpg" width="270" alt="Illustration for Quantum Circuit Optimization Advisor" /></td><td><sub><b>SCIENTIFIC ML · QISKIT</b></sub><h3>Quantum Circuit Optimization Advisor</h3><p>Compares transpiler settings by circuit depth, gate count, and modeled noise. A random forest predicts success probability, and a dashboard shows the trade-offs for each circuit.</p></td></tr>
+</table>
 
-<table><tr><td width="40%"><img src="assets/observatory-antbot.svg" width="100%" alt="AntBot" /></td><td><h3>AntBot</h3><p>Hexapod locomotion tested in simulation and on a physical prototype. I co-authored the associated IEEE conference paper.</p><p><sub>Python · Inverse kinematics · Tripod gait</sub></p><a href="https://github.com/Rishithachappidi/AntBot-Hexapod-Surveillance">Source code</a></td></tr></table>
+## Applied machine learning and optimization
 
-<table><tr><td width="40%"><img src="assets/observatory-satellites.svg" width="100%" alt="Four-satellite attitude control" /></td><td><h3>Four-satellite attitude control</h3><p>In one held-out pointing-fault scenario, event scheduling reduced packet attempts by about 45% with about 0.02° more pairwise RMS attitude error.</p><p><sub>MATLAB/Simulink · Fault recovery · 440 held-out runs</sub></p><a href="https://github.com/Rishithachappidi/Communication-Aware-Fault-Tolerant-Attitude-Coordination-of-Four-Satellites">Source code</a></td></tr></table>
-
-<table><tr><td width="40%"><img src="assets/observatory-quantum.svg" width="100%" alt="Quantum Circuit Optimization Advisor" /></td><td><h3>Quantum Circuit Optimization Advisor</h3><p>Compares Qiskit optimization levels using circuit depth, gate counts, and modeled noise. Includes an interactive browser dashboard.</p><p><sub>Python · Qiskit · Random Forest · Streamlit</sub></p><a href="https://github.com/Rishithachappidi/Quantum-Circuit-Optimization-Advisor">Source code</a></td></tr></table>
-
-## More work
-
-**SupplyGrid** — Supplier disruption simulation, audited recovery optimization, and inventory replanning. [Code](https://github.com/Rishithachappidi/SupplyGrid_)
-
-**Fake Job Recruitment Detection** — Comparison of Logistic Regression, Linear SVM, and Random Forest on job-posting data. [Code](https://github.com/Rishithachappidi/Fake-Job-Recruitment-Detection)
-
-**5G Edge Scheduling** — Q-learning and EDF scheduling evaluated under simulated workloads. [Code](https://github.com/Rishithachappidi/Adaptive-Task-Scheduling-5G-Edge-Computing)
+| Project | What it investigates |
+| --- | --- |
+| **SupplyGrid** | How supplier outages propagate and how recovery plans change after inventory loss. |
+| **Fake Job Recruitment Detection** | How logistic regression, linear SVM, and random forest compare on imbalanced job-posting data. |
+| **5G Edge Scheduling** | How Q-learning and deadline-based scheduling compare under simulated edge workloads. |
